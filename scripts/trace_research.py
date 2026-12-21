@@ -18,7 +18,7 @@ import urllib.request
 from pathlib import Path
 from typing import Any, Iterable
 
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 SCHEMA_VERSION = "1.0"
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_CHECKER = ROOT / "vendor" / "citeguard.py"

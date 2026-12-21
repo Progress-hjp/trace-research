@@ -396,7 +396,9 @@ class AgentLoopTests(unittest.TestCase):
         self.assertEqual(expected_files, sorted(p.name for p in out.iterdir() if p.is_file()))
         for name in expected_files:
             with self.subTest(file=name):
-                self.assertEqual((out / name).read_bytes(), (committed / name).read_bytes(), name)
+                actual = (out / name).read_bytes().replace(b"\r\n", b"\n")
+                expected = (committed / name).read_bytes().replace(b"\r\n", b"\n")
+                self.assertEqual(actual, expected, name)
 
 
 class OpenAIBackendTests(unittest.TestCase):
@@ -498,7 +500,7 @@ class CliTests(unittest.TestCase):
                 ])
             self.assertEqual(code, 0)
             text = stdout.getvalue()
-            self.assertIn("TraceResearch 1.0.0 - PASSED", text)
+            self.assertIn("TraceResearch 1.0.1 - PASSED", text)
             self.assertIn("attempt 1 [draft]: audit_failed: QUOTE_NOT_FOUND", text)
             self.assertIn("attempt 2 [repair]: passed", text)
             self.assertIn("Final audit: pass - 7 claims, 7 supported, 7 citations, 2 sources", text)

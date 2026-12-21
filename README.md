@@ -48,7 +48,7 @@ python scripts/trace_research.py run \
 Observed result:
 
 ```text
-TraceResearch 1.0.0 - PASSED
+TraceResearch 1.0.1 - PASSED
 Model calls: 3 | revisions used: 1
   attempt 1 [draft]: audit_failed: QUOTE_NOT_FOUND
   attempt 2 [repair]: passed

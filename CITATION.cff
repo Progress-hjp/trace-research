@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata below."
 type: software
 title: "TraceResearch: an evidence-first research agent loop with a deterministic citation gate"
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-21
 license: MIT
 authors:

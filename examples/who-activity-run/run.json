@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "tool": {
     "name": "trace-research",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "status": "passed",
   "question": "What does the WHO say about the scale of physical inactivity among adults, its associated risk, and the physical activity recommendations for adults aged 18–64? Use only the two supplied WHO snapshots. Do not give medical advice.",

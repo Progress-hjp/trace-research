@@ -3,6 +3,15 @@
 All notable changes are documented here. The project follows
 [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-12-21
+
+### Fixed
+
+- Enforced LF line endings for text files with `.gitattributes` so Windows
+  clones satisfy the deterministic-demo test.
+- Made the demo comparison normalize CRLF/LF before comparing artifacts, so
+  the test is robust across Git checkout settings.
+
 ## [1.0.0] - 2026-12-21
 
 ### Added

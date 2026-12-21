@@ -3,7 +3,7 @@ name: trace-research
 description: Run and review a bounded evidence-first research loop that plans, drafts from frozen sources, audits with CiteGuard, and repairs rejected drafts. Use when asked to produce a source-grounded research brief from a local sources.json bundle, reproduce the WHO demo, or review an agent run manifest.
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # TraceResearch operator
