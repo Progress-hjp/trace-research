@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "trace-research",
+    "version": "1.0.0"
+  },
+  "status": "passed",
+  "question": "What does the WHO say about the scale of physical inactivity among adults, its associated risk, and the physical activity recommendations for adults aged 18–64? Use only the two supplied WHO snapshots. Do not give medical advice.",
+  "backend": {
+    "name": "scripted",
+    "fixture": true,
+    "script": "script.json"
+  },
+  "checker": {
+    "name": "citeguard",
+    "version": "1.1.0",
+    "bundled": true
+  },
+  "max_revisions": 2,
+  "model_calls": 3,
+  "revisions_used": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "purpose": "draft",
+      "outcome": "audit_failed",
+      "audit_exit": 1,
+      "finding_codes": [
+        "QUOTE_NOT_FOUND"
+      ],
+      "findings": [
+        {
+          "code": "QUOTE_NOT_FOUND",
+          "severity": "error",
+          "message": "quote is not an exact, contiguous excerpt from S1: \"Thirty-two percent of adults and 86% of adolescents do not meet the r...\"",
+          "path": "claims.json",
+          "claim_id": "C1",
+          "source_id": "S1"
+        }
+      ]
+    },
+    {
+      "attempt": 2,
+      "purpose": "repair",
+      "outcome": "passed",
+      "audit_exit": 0,
+      "finding_codes": []
+    }
+  ],
+  "final": {
+    "title": "WHO guidance on adult physical activity",
+    "audit_status": "pass",
+    "claims": 7,
+    "supported": 7,
+    "citations": 7,
+    "sources": 2
+  },
+  "artifacts": [
+    "audit.json",
+    "audit.md",
+    "claims.json",
+    "plan.json",
+    "question.md",
+    "report.md",
+    "sources.json"
+  ]
+}

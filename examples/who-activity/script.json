@@ -1,0 +1,203 @@
+{
+  "plan": [
+    {
+      "objective": "Summarize WHO evidence on adult physical inactivity and its recommended adult activity levels using only the supplied snapshots.",
+      "subquestions": [
+        "How common is insufficient physical activity among adults, and what risk does the WHO fact sheet associate with it?",
+        "What aerobic and muscle-strengthening activity levels does WHO recommend for adults aged 18–64?"
+      ],
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "draft": [
+    {
+      "title": "WHO guidance on adult physical activity",
+      "sections": [
+        {
+          "heading": "Physical inactivity: scale and risk",
+          "claims": [
+            {
+              "text": "The WHO fact sheet states that 32% of adults and 86% of adolescents do not meet the recommended levels of physical activity.",
+              "support": "supported",
+              "citations": [
+                {
+                  "source": "S1",
+                  "quote": "Thirty-two percent of adults and 86% of adolescents do not meet the recommended levels of physical activity.",
+                  "locator": "Key facts, fourth bullet"
+                }
+              ]
+            },
+            {
+              "text": "A recent study cited by the WHO fact sheet found that nearly one third (31%) of the world’s adult population – 1.8 billion adults – are physically inactive.",
+              "support": "supported",
+              "citations": [
+                {
+                  "source": "S1",
+                  "quote": "A recent study (1) found that nearly one third (31%) of the world’s adult population – 1.8 billion adults – are physically inactive.",
+                  "locator": "Levels of physical inactivity globally, paragraph 1"
+                }
+              ]
+            },
+            {
+              "text": "According to the WHO fact sheet, people who are insufficiently active have a 20–30% increased risk of death compared to people who are sufficiently active.",
+              "support": "supported",
+              "citations": [
+                {
+                  "source": "S1",
+                  "quote": "People who are insufficiently active have a 20–30% increased risk of death compared to people who are sufficiently active.",
+                  "locator": "Benefits of physical activity and risks of sedentary behaviour and inactivity, paragraph 1"
+                }
+              ]
+            },
+            {
+              "text": "If the trend described in the WHO fact sheet continues, the proportion of adults not meeting recommended physical activity levels is projected to rise to 35% by 2030.",
+              "support": "supported",
+              "citations": [
+                {
+                  "source": "S1",
+                  "quote": "If this trend continues, the proportion of adults not meeting recommended levels of physical activity is projected to rise to 35% by 2030.",
+                  "locator": "Levels of physical inactivity globally, paragraph 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What WHO recommends for adults aged 18–64",
+          "claims": [
+            {
+              "text": "For adults aged 18–64, WHO recommends at least 150 minutes of moderate-intensity physical activity throughout the week, or at least 75 minutes of vigorous-intensity physical activity, or an equivalent combination of both.",
+              "support": "supported",
+              "citations": [
+                {
+                  "source": "S2",
+                  "quote": "Adults aged 18–64 years Should do at least 150 minutes of moderate-intensity physical activity throughout the week, or do at least 75 minutes of vigorous-intensity physical activity, or an equivalent combination of both.",
+                  "locator": "Adults aged 18–64 years, first bullet"
+                }
+              ]
+            },
+            {
+              "text": "For additional health benefits, WHO advises adults to increase their moderate-intensity physical activity to 300 minutes per week, or equivalent.",
+              "support": "supported",
+              "citations": [
+                {
+                  "source": "S2",
+                  "quote": "For additional health benefits, adults should increase their moderate-intensity physical activity to 300 minutes per week, or equivalent.",
+                  "locator": "Adults aged 18–64 years, second bullet"
+                }
+              ]
+            },
+            {
+              "text": "WHO's adult guidance also recommends muscle-strengthening activities involving major muscle groups on 2 or more days a week.",
+              "support": "supported",
+              "citations": [
+                {
+                  "source": "S2",
+                  "quote": "Muscle-strengthening activities should be done involving major muscle groups on 2 or more days a week.",
+                  "locator": "Adults aged 18–64 years, third bullet"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repair": [
+    {
+      "title": "WHO guidance on adult physical activity",
+      "sections": [
+        {
+          "heading": "Physical inactivity: scale and risk",
+          "claims": [
+            {
+              "text": "The WHO fact sheet states that 31% of adults and 86% of adolescents do not meet the recommended levels of physical activity.",
+              "support": "supported",
+              "citations": [
+                {
+                  "source": "S1",
+                  "quote": "Thirty-one percent of adults and 86% of adolescents do not meet the recommended levels of physical activity.",
+                  "locator": "Key facts, fourth bullet"
+                }
+              ]
+            },
+            {
+              "text": "A recent study cited by the WHO fact sheet found that nearly one third (31%) of the world’s adult population – 1.8 billion adults – are physically inactive.",
+              "support": "supported",
+              "citations": [
+                {
+                  "source": "S1",
+                  "quote": "A recent study (1) found that nearly one third (31%) of the world’s adult population – 1.8 billion adults – are physically inactive.",
+                  "locator": "Levels of physical inactivity globally, paragraph 1"
+                }
+              ]
+            },
+            {
+              "text": "According to the WHO fact sheet, people who are insufficiently active have a 20–30% increased risk of death compared to people who are sufficiently active.",
+              "support": "supported",
+              "citations": [
+                {
+                  "source": "S1",
+                  "quote": "People who are insufficiently active have a 20–30% increased risk of death compared to people who are sufficiently active.",
+                  "locator": "Benefits of physical activity and risks of sedentary behaviour and inactivity, paragraph 1"
+                }
+              ]
+            },
+            {
+              "text": "If the trend described in the WHO fact sheet continues, the proportion of adults not meeting recommended physical activity levels is projected to rise to 35% by 2030.",
+              "support": "supported",
+              "citations": [
+                {
+                  "source": "S1",
+                  "quote": "If this trend continues, the proportion of adults not meeting recommended levels of physical activity is projected to rise to 35% by 2030.",
+                  "locator": "Levels of physical inactivity globally, paragraph 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What WHO recommends for adults aged 18–64",
+          "claims": [
+            {
+              "text": "For adults aged 18–64, WHO recommends at least 150 minutes of moderate-intensity physical activity throughout the week, or at least 75 minutes of vigorous-intensity physical activity, or an equivalent combination of both.",
+              "support": "supported",
+              "citations": [
+                {
+                  "source": "S2",
+                  "quote": "Adults aged 18–64 years Should do at least 150 minutes of moderate-intensity physical activity throughout the week, or do at least 75 minutes of vigorous-intensity physical activity, or an equivalent combination of both.",
+                  "locator": "Adults aged 18–64 years, first bullet"
+                }
+              ]
+            },
+            {
+              "text": "For additional health benefits, WHO advises adults to increase their moderate-intensity physical activity to 300 minutes per week, or equivalent.",
+              "support": "supported",
+              "citations": [
+                {
+                  "source": "S2",
+                  "quote": "For additional health benefits, adults should increase their moderate-intensity physical activity to 300 minutes per week, or equivalent.",
+                  "locator": "Adults aged 18–64 years, second bullet"
+                }
+              ]
+            },
+            {
+              "text": "WHO's adult guidance also recommends muscle-strengthening activities involving major muscle groups on 2 or more days a week.",
+              "support": "supported",
+              "citations": [
+                {
+                  "source": "S2",
+                  "quote": "Muscle-strengthening activities should be done involving major muscle groups on 2 or more days a week.",
+                  "locator": "Adults aged 18–64 years, third bullet"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

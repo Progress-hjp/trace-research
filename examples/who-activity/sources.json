@@ -1,0 +1,18 @@
+{
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Physical activity - World Health Organization fact sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+      "retrieved_at": "2026-12-21",
+      "text": "Thirty-one percent of adults and 86% of adolescents do not meet the recommended levels of physical activity.\nPhysical inactivity is one of the leading risk factors for noncommunicable diseases mortality. People who are insufficiently active have a 20–30% increased risk of death compared to people who are sufficiently active. Regular physical activity is associated with:\nWHO regularly monitors trends in physical inactivity. A recent study (1) found that nearly one third (31%) of the world’s adult population – 1.8 billion adults – are physically inactive. That is, they do not meet the global recommendations of at least 150 minutes of moderate-intensity physical activity per week. This is an increase of five percentage points between 2010 and 2022. If this trend continues, the proportion of adults not meeting recommended levels of physical activity is projected to rise to 35% by 2030."
+    },
+    {
+      "id": "S2",
+      "title": "Physical activity - WHO Be Healthy initiative",
+      "url": "https://www.who.int/initiatives/behealthy/physical-activity",
+      "retrieved_at": "2026-12-21",
+      "text": "Below are the levels of physical activity WHO recommends people of different ages undertake.\nAdults aged 18–64 years\nShould do at least 150 minutes of moderate-intensity physical activity throughout the week, or do at least 75 minutes of vigorous-intensity physical activity, or an equivalent combination of both.\nFor additional health benefits, adults should increase their moderate-intensity physical activity to 300 minutes per week, or equivalent.\nMuscle-strengthening activities should be done involving major muscle groups on 2 or more days a week."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Unit and integration tests
+        run: python -m unittest discover -s tests -v
+      - name: Offline agent demo
+        run: |
+          python scripts/trace_research.py run \
+            --question-file examples/who-activity/question.md \
+            --sources examples/who-activity/sources.json \
+            --backend scripted \
+            --script examples/who-activity/script.json \
+            --out "$RUNNER_TEMP/who-activity-demo"
+      - name: Check vendored checker
+        run: python vendor/citeguard.py check examples/who-activity-run

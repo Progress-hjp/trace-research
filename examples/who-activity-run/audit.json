@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "citeguard",
+    "version": "1.1.0"
+  },
+  "case": "who-activity-run",
+  "status": "pass",
+  "scope": "mechanical provenance checks; semantic support labels are authored judgments",
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "sources": 2,
+    "claims": 7,
+    "supported": 7,
+    "flagged": 0,
+    "citations": 7
+  },
+  "findings": [],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "The WHO fact sheet states that 31% of adults and 86% of adolescents do not meet the recommended levels of physical activity.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Thirty-one percent of adults and 86% of adolescents do not meet the recommended levels of physical activity.",
+          "locator": "Key facts, fourth bullet"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "A recent study cited by the WHO fact sheet found that nearly one third (31%) of the world’s adult population – 1.8 billion adults – are physically inactive.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "A recent study (1) found that nearly one third (31%) of the world’s adult population – 1.8 billion adults – are physically inactive.",
+          "locator": "Levels of physical inactivity globally, paragraph 1"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "According to the WHO fact sheet, people who are insufficiently active have a 20–30% increased risk of death compared to people who are sufficiently active.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "People who are insufficiently active have a 20–30% increased risk of death compared to people who are sufficiently active.",
+          "locator": "Benefits of physical activity and risks of sedentary behaviour and inactivity, paragraph 1"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "If the trend described in the WHO fact sheet continues, the proportion of adults not meeting recommended physical activity levels is projected to rise to 35% by 2030.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "If this trend continues, the proportion of adults not meeting recommended levels of physical activity is projected to rise to 35% by 2030.",
+          "locator": "Levels of physical inactivity globally, paragraph 1"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "For adults aged 18–64, WHO recommends at least 150 minutes of moderate-intensity physical activity throughout the week, or at least 75 minutes of vigorous-intensity physical activity, or an equivalent combination of both.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S2",
+          "quote": "Adults aged 18–64 years Should do at least 150 minutes of moderate-intensity physical activity throughout the week, or do at least 75 minutes of vigorous-intensity physical activity, or an equivalent combination of both.",
+          "locator": "Adults aged 18–64 years, first bullet"
+        }
+      ]
+    },
+    {
+      "id": "C6",
+      "text": "For additional health benefits, WHO advises adults to increase their moderate-intensity physical activity to 300 minutes per week, or equivalent.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S2",
+          "quote": "For additional health benefits, adults should increase their moderate-intensity physical activity to 300 minutes per week, or equivalent.",
+          "locator": "Adults aged 18–64 years, second bullet"
+        }
+      ]
+    },
+    {
+      "id": "C7",
+      "text": "WHO's adult guidance also recommends muscle-strengthening activities involving major muscle groups on 2 or more days a week.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S2",
+          "quote": "Muscle-strengthening activities should be done involving major muscle groups on 2 or more days a week.",
+          "locator": "Adults aged 18–64 years, third bullet"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Physical activity - World Health Organization fact sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+      "retrieved_at": "2026-12-21",
+      "sha256": "83fbb9a24f773536ebd4bf3a76e6c0e542f7edf8b36c1b680b176bfe5e384017"
+    },
+    {
+      "id": "S2",
+      "title": "Physical activity - WHO Be Healthy initiative",
+      "url": "https://www.who.int/initiatives/behealthy/physical-activity",
+      "retrieved_at": "2026-12-21",
+      "sha256": "74cfd9b2b9049c0da94ca10e612b4a255dc916752009f7890eace07ee9b43fb8"
+    }
+  ],
+  "inputs_sha256": {
+    "report.md": "793fa5f7c5f09173ca7375c95e7c33e1494e6a627c4d822a1735c8196c02faaf",
+    "sources.json": "341a115c55cae79a7c9908e3262cd5e6d3b473a82753558c10a25133a3777d7f",
+    "claims.json": "d26f0090205d05220b8146b6a42c9046f3d9509e0ac8c4f917f1c287bac0e725"
+  }
+}
