@@ -1,0 +1,11 @@
+{
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Atlas Analytics Data Retention Standard (fictional)",
+      "url": "https://example.invalid/atlas-retention/source",
+      "retrieved_at": "2026-12-21",
+      "text": "Atlas Analytics Data Retention Standard (fictional). Production application logs are retained for 30 days. Security audit logs are retained for 12 months. Billing records are retained for 7 years. Deletion requests are reviewed within 14 days, but records under a legal hold are excluded from deletion until the hold is released."
+    }
+  ]
+}

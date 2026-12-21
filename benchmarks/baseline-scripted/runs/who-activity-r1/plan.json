@@ -1,0 +1,11 @@
+{
+  "objective": "Summarize WHO evidence on adult physical inactivity and its recommended adult activity levels using only the supplied snapshots.",
+  "subquestions": [
+    "How common is insufficient physical activity among adults, and what risk does the WHO fact sheet associate with it?",
+    "What aerobic and muscle-strengthening activity levels does WHO recommend for adults aged 18–64?"
+  ],
+  "source_ids": [
+    "S1",
+    "S2"
+  ]
+}

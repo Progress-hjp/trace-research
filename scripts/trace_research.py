@@ -18,7 +18,7 @@ import urllib.request
 from pathlib import Path
 from typing import Any, Iterable
 
-VERSION = "1.0.1"
+VERSION = "1.1.0"
 SCHEMA_VERSION = "1.0"
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_CHECKER = ROOT / "vendor" / "citeguard.py"
@@ -377,6 +377,8 @@ class OpenAICompatibleBackend:
             raise ConfigError(f"environment variable {api_key_env} is not set; set it or use a local OpenAI-compatible server")
         self.temperature = temperature
         self.timeout = timeout
+        self.usage_reported = False
+        self.usage_total = {"prompt_tokens": 0, "completion_tokens": 0, "total_tokens": 0}
 
     def describe(self) -> dict[str, Any]:
         parsed = urllib.parse.urlparse(self.base_url)
@@ -424,6 +426,13 @@ class OpenAICompatibleBackend:
             content = response_payload["choices"][0]["message"]["content"]
         except (json.JSONDecodeError, KeyError, IndexError, TypeError) as exc:
             raise BackendError("model endpoint returned an unexpected response shape") from exc
+        usage = response_payload.get("usage") if isinstance(response_payload, dict) else None
+        if isinstance(usage, dict):
+            self.usage_reported = True
+            for key in self.usage_total:
+                value = usage.get(key)
+                if isinstance(value, int) and not isinstance(value, bool):
+                    self.usage_total[key] += value
         if isinstance(content, list):
             content = "".join(part.get("text", "") if isinstance(part, dict) else str(part) for part in content)
         if not isinstance(content, str) or not content.strip():

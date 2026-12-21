@@ -1,0 +1,11 @@
+{
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Helios Home Battery Limited Warranty (fictional)",
+      "url": "https://example.invalid/helios-warranty/source",
+      "retrieved_at": "2026-12-21",
+      "text": "Helios Home Battery Limited Warranty (fictional). The standard warranty covers manufacturing defects for 10 years from the installation date. Capacity is warranted to retain at least 70 percent of rated capacity through year 10. Labor for a covered replacement is included during the first 5 years. Damage from unauthorized modification or flood is excluded. Annual inspection is recommended but is not required to keep coverage."
+    }
+  ]
+}

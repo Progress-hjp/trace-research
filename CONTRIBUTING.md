@@ -17,6 +17,7 @@ Thanks for improving evidence-first research tooling.
      --script examples/who-activity/script.json \
      --out "$TMPDIR/who-activity-demo"
    python vendor/citeguard.py check examples/who-activity-run
+   python scripts/evaluate.py --out "$TMPDIR/trace-eval-check"
    ```
 
 3. Add tests for new loop behavior and failure modes. Never weaken the
@@ -30,6 +31,11 @@ Thanks for improving evidence-first research tooling.
 The vendored CiteGuard file should only change when re-vendoring a released
 upstream version; update `vendor/README.md`, its license, and the pinned
 version together.
+
+If you change an evaluation case or the baseline, keep the suite version and
+metric definitions in sync, rerun the scripted baseline, and do not describe
+it as a live-model result. Real-model reports must follow
+`docs/evaluation-protocol.md` and include failures.
 
 By contributing, you agree that your contribution is distributed under the
 [MIT License](LICENSE). Report vulnerabilities as described in

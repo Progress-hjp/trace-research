@@ -35,3 +35,5 @@ jobs:
             --out "$RUNNER_TEMP/who-activity-demo"
       - name: Check vendored checker
         run: python vendor/citeguard.py check examples/who-activity-run
+      - name: Scripted evaluation baseline
+        run: python scripts/evaluate.py --out "$RUNNER_TEMP/trace-evaluation"

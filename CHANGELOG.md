@@ -3,6 +3,19 @@
 All notable changes are documented here. The project follows
 [Semantic Versioning](https://semver.org/).
 
+## [1.1.0] - 2026-12-21
+
+### Added
+
+- Manifest-based evaluation runner for TraceResearch with repeated runs,
+  gate/first-pass/repair/blocked/error metrics, finding-code counts, and
+  deterministic rubric coverage checks.
+- Diagnostic suite with one real-WHO-source brief and three fictional policy
+  briefs, plus a committed scripted baseline report.
+- Optional provider token-usage tracking and harness-measured timing for live
+  OpenAI-compatible endpoints.
+- Evaluation protocol, benchmarks documentation, and 14 new tests (53 total).
+
 ## [1.0.1] - 2026-12-21
 
 ### Fixed

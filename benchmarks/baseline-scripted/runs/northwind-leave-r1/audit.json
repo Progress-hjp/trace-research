@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "citeguard",
+    "version": "1.1.0"
+  },
+  "case": "northwind-leave-r1",
+  "status": "pass",
+  "scope": "mechanical provenance checks; semantic support labels are authored judgments",
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "sources": 1,
+    "claims": 5,
+    "supported": 5,
+    "flagged": 0,
+    "citations": 5
+  },
+  "findings": [],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Full-time employees accrue 20 days of paid leave each calendar year.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Full-time employees accrue 20 days of paid leave each calendar year.",
+          "locator": "Accrual section"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Employees may carry up to 5 unused paid-leave days into the next calendar year.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Up to 5 unused days may be carried into the next calendar year.",
+          "locator": "Carryover section"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Carryover days must be used by 31 March.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Carryover days must be used by 31 March.",
+          "locator": "Carryover section"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "Leave requests of 3 or more consecutive days require manager approval at least 10 business days in advance.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Leave requests of 3 or more consecutive days require manager approval at least 10 business days in advance.",
+          "locator": "Approval section"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "Parental leave is administered separately.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Parental leave is administered separately.",
+          "locator": "Parental leave section"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Northwind Labs Employee Handbook (fictional)",
+      "url": "https://example.invalid/northwind-leave/source",
+      "retrieved_at": "2026-12-21",
+      "sha256": "3e741b7df86578904f631d5fb2b57ed2cf5099dac3774c990eab2aa41f156b83"
+    }
+  ],
+  "inputs_sha256": {
+    "report.md": "69ba302f44f9b21de15542b77b37134ab7b9e2ac851fafa03c6172dea2d11f56",
+    "sources.json": "1fb2f76a16801602b19191fe32604ce09bd4a8df820dc4ca1103f982a307056f",
+    "claims.json": "ea3bcaa3c8084c51b2a4bbba71dc0035204075085902f430bfc6a834a60751b7"
+  }
+}

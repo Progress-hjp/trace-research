@@ -1,0 +1,335 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "trace-research-evaluation",
+    "version": "1.0.0"
+  },
+  "suite": "trace-research-gate-suite-v1",
+  "suite_description": "Diagnostic suite: four source-grounded briefs. One uses real WHO snapshots; three use clearly fictional policy documents to vary domain and vocabulary. Passing the gate measures citation integrity, not truth. Deterministic rubric checks are a coverage proxy, not semantic grading.",
+  "label": null,
+  "backend": {
+    "name": "scripted",
+    "fixture": true
+  },
+  "settings": {
+    "repeats": 1,
+    "max_revisions": 2,
+    "checker_version": "1.1.0"
+  },
+  "summary": {
+    "runs": 4,
+    "gate_passed": 4,
+    "gate_pass_rate": 1.0,
+    "first_pass": 3,
+    "first_pass_rate": 0.75,
+    "passed_after_repair": 1,
+    "blocked": 0,
+    "runtime_errors": 0,
+    "avg_model_calls": 2.25,
+    "avg_revisions": 0.25,
+    "finding_code_counts": {
+      "QUOTE_NOT_FOUND": 1
+    },
+    "rubric_evaluated": 4,
+    "rubric_met": 4,
+    "rubric_met_rate": 1.0
+  },
+  "runs": [
+    {
+      "case": "who-activity",
+      "kind": "real public WHO sources",
+      "repeat": 1,
+      "status": "passed",
+      "revisions_used": 1,
+      "model_calls": 3,
+      "attempt_outcomes": [
+        "audit_failed",
+        "passed"
+      ],
+      "finding_codes": [
+        "QUOTE_NOT_FOUND"
+      ],
+      "final": {
+        "title": "WHO guidance on adult physical activity",
+        "audit_status": "pass",
+        "claims": 7,
+        "supported": 7,
+        "citations": 7,
+        "sources": 2
+      },
+      "rubric": {
+        "evaluated": true,
+        "met": true,
+        "details": {
+          "gate_passed": true,
+          "supported_claims": 7,
+          "minimum_supported_claims": 7,
+          "claim_count_ok": true,
+          "required_source_ids": [
+            "S1",
+            "S2"
+          ],
+          "missing_source_ids": [],
+          "term_groups": [
+            {
+              "any_of": [
+                "31%",
+                "thirty-one percent"
+              ],
+              "matched": "31%"
+            },
+            {
+              "any_of": [
+                "150"
+              ],
+              "matched": "150"
+            },
+            {
+              "any_of": [
+                "300"
+              ],
+              "matched": "300"
+            },
+            {
+              "any_of": [
+                "2 or more days",
+                "two or more days"
+              ],
+              "matched": "2 or more days"
+            },
+            {
+              "any_of": [
+                "20–30%",
+                "20-30%",
+                "20 to 30 percent"
+              ],
+              "matched": "20–30%"
+            }
+          ],
+          "missing_term_groups": []
+        }
+      },
+      "artifacts_dir": "runs/who-activity-r1",
+      "expected_scripted_status": "passed",
+      "scripted_expectation_ok": true
+    },
+    {
+      "case": "northwind-leave",
+      "kind": "synthetic fictional policy document",
+      "repeat": 1,
+      "status": "passed",
+      "revisions_used": 0,
+      "model_calls": 2,
+      "attempt_outcomes": [
+        "passed"
+      ],
+      "finding_codes": [],
+      "final": {
+        "title": "Northwind Labs paid leave brief",
+        "audit_status": "pass",
+        "claims": 5,
+        "supported": 5,
+        "citations": 5,
+        "sources": 1
+      },
+      "rubric": {
+        "evaluated": true,
+        "met": true,
+        "details": {
+          "gate_passed": true,
+          "supported_claims": 5,
+          "minimum_supported_claims": 5,
+          "claim_count_ok": true,
+          "required_source_ids": [
+            "S1"
+          ],
+          "missing_source_ids": [],
+          "term_groups": [
+            {
+              "any_of": [
+                "20 days"
+              ],
+              "matched": "20 days"
+            },
+            {
+              "any_of": [
+                "5 unused",
+                "5 unused paid-leave",
+                "up to 5"
+              ],
+              "matched": "5 unused"
+            },
+            {
+              "any_of": [
+                "31 March"
+              ],
+              "matched": "31 March"
+            },
+            {
+              "any_of": [
+                "10 business days"
+              ],
+              "matched": "10 business days"
+            },
+            {
+              "any_of": [
+                "parental leave"
+              ],
+              "matched": "parental leave"
+            }
+          ],
+          "missing_term_groups": []
+        }
+      },
+      "artifacts_dir": "runs/northwind-leave-r1",
+      "expected_scripted_status": "passed",
+      "scripted_expectation_ok": true
+    },
+    {
+      "case": "helios-warranty",
+      "kind": "synthetic fictional policy document",
+      "repeat": 1,
+      "status": "passed",
+      "revisions_used": 0,
+      "model_calls": 2,
+      "attempt_outcomes": [
+        "passed"
+      ],
+      "finding_codes": [],
+      "final": {
+        "title": "Helios home-battery warranty brief",
+        "audit_status": "pass",
+        "claims": 5,
+        "supported": 5,
+        "citations": 5,
+        "sources": 1
+      },
+      "rubric": {
+        "evaluated": true,
+        "met": true,
+        "details": {
+          "gate_passed": true,
+          "supported_claims": 5,
+          "minimum_supported_claims": 5,
+          "claim_count_ok": true,
+          "required_source_ids": [
+            "S1"
+          ],
+          "missing_source_ids": [],
+          "term_groups": [
+            {
+              "any_of": [
+                "10 years"
+              ],
+              "matched": "10 years"
+            },
+            {
+              "any_of": [
+                "70 percent"
+              ],
+              "matched": "70 percent"
+            },
+            {
+              "any_of": [
+                "first 5 years"
+              ],
+              "matched": "first 5 years"
+            },
+            {
+              "any_of": [
+                "unauthorized modification",
+                "flood"
+              ],
+              "matched": "unauthorized modification"
+            },
+            {
+              "any_of": [
+                "annual inspection"
+              ],
+              "matched": "annual inspection"
+            }
+          ],
+          "missing_term_groups": []
+        }
+      },
+      "artifacts_dir": "runs/helios-warranty-r1",
+      "expected_scripted_status": "passed",
+      "scripted_expectation_ok": true
+    },
+    {
+      "case": "atlas-retention",
+      "kind": "synthetic fictional policy document",
+      "repeat": 1,
+      "status": "passed",
+      "revisions_used": 0,
+      "model_calls": 2,
+      "attempt_outcomes": [
+        "passed"
+      ],
+      "finding_codes": [],
+      "final": {
+        "title": "Atlas Analytics data retention brief",
+        "audit_status": "pass",
+        "claims": 5,
+        "supported": 5,
+        "citations": 5,
+        "sources": 1
+      },
+      "rubric": {
+        "evaluated": true,
+        "met": true,
+        "details": {
+          "gate_passed": true,
+          "supported_claims": 5,
+          "minimum_supported_claims": 5,
+          "claim_count_ok": true,
+          "required_source_ids": [
+            "S1"
+          ],
+          "missing_source_ids": [],
+          "term_groups": [
+            {
+              "any_of": [
+                "30 days"
+              ],
+              "matched": "30 days"
+            },
+            {
+              "any_of": [
+                "12 months"
+              ],
+              "matched": "12 months"
+            },
+            {
+              "any_of": [
+                "7 years"
+              ],
+              "matched": "7 years"
+            },
+            {
+              "any_of": [
+                "14 days"
+              ],
+              "matched": "14 days"
+            },
+            {
+              "any_of": [
+                "legal hold"
+              ],
+              "matched": "legal hold"
+            }
+          ],
+          "missing_term_groups": []
+        }
+      },
+      "artifacts_dir": "runs/atlas-retention-r1",
+      "expected_scripted_status": "passed",
+      "scripted_expectation_ok": true
+    }
+  ],
+  "notes": [
+    "Gate pass means the final CiteGuard audit had zero errors; it is not proof of truth.",
+    "Rubric coverage uses deterministic term/source/count checks and requires a passed gate; it is not semantic grading.",
+    "The scripted backend is a deterministic fixture, not a language model."
+  ]
+}

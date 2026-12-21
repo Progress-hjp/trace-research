@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "trace-research",
+    "version": "1.1.0"
+  },
+  "status": "passed",
+  "question": "Using only the retention standard, summarize the three retention periods and the exception that can delay deletion.",
+  "backend": {
+    "name": "scripted",
+    "fixture": true,
+    "script": "script.json"
+  },
+  "checker": {
+    "name": "citeguard",
+    "version": "1.1.0",
+    "bundled": true
+  },
+  "max_revisions": 2,
+  "model_calls": 2,
+  "revisions_used": 0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "purpose": "draft",
+      "outcome": "passed",
+      "audit_exit": 0,
+      "finding_codes": []
+    }
+  ],
+  "final": {
+    "title": "Atlas Analytics data retention brief",
+    "audit_status": "pass",
+    "claims": 5,
+    "supported": 5,
+    "citations": 5,
+    "sources": 1
+  },
+  "artifacts": [
+    "audit.json",
+    "audit.md",
+    "claims.json",
+    "plan.json",
+    "question.md",
+    "report.md",
+    "sources.json"
+  ]
+}

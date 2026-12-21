@@ -68,3 +68,18 @@ prompt injection is not solved and a reviewer should inspect outputs.
 Mutation testing for the demo must not alter the committed `vendor/citeguard.py`
 or reduce quote matching. If a change to the checker is needed, it belongs
 upstream in CiteGuard and should be vendored again at a pinned version.
+
+## Evaluation harness
+
+`scripts/evaluate.py` runs `benchmarks/manifest.json` through the same loop and
+writes `evaluation.json` and `evaluation.md`. With `--backend scripted` it
+reproduces the deterministic baseline under `benchmarks/baseline-scripted`.
+That is harness verification only, not evidence of live-model quality.
+
+For a real model, set the API key in an environment variable, choose a model,
+and pass `--backend openai --model NAME --repeats 3 --label ...`. The harness
+records gate/first-pass/repair/blocked/error counts, finding-code counts,
+deterministic rubric coverage, timing, and provider-reported usage when
+present. Do not call the rubric "semantic accuracy", do not omit blocked runs,
+and do not publish a live result without the protocol in
+`docs/evaluation-protocol.md`. The current repository has no live-model report.

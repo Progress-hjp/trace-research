@@ -3,7 +3,7 @@ name: trace-research
 description: Run and review a bounded evidence-first research loop that plans, drafts from frozen sources, audits with CiteGuard, and repairs rejected drafts. Use when asked to produce a source-grounded research brief from a local sources.json bundle, reproduce the WHO demo, or review an agent run manifest.
 license: MIT
 metadata:
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # TraceResearch operator
@@ -62,3 +62,13 @@ result to make a run pass.
 
 Read `references/operator-protocol.md` for artifacts, exit codes, and the
 review checklist.
+
+To verify the harness on the diagnostic suite, run:
+
+```sh
+python scripts/evaluate.py --out reports/scripted-baseline
+```
+
+This is a scripted fixture baseline, not a live-model result. Use
+`--backend openai --model NAME --repeats 3` only with a user-controlled API
+key environment variable; report results honestly, including blocked runs.

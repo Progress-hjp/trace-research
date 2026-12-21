@@ -48,7 +48,7 @@ python scripts/trace_research.py run \
 Observed result:
 
 ```text
-TraceResearch 1.0.1 - PASSED
+TraceResearch 1.1.0 - PASSED
 Model calls: 3 | revisions used: 1
   attempt 1 [draft]: audit_failed: QUOTE_NOT_FOUND
   attempt 2 [repair]: passed
@@ -103,6 +103,47 @@ success-rate benchmark is claimed in this release.** Output quality depends
 on the chosen model, prompt adherence, and source bundle. A weak model can
 still be blocked after exhausting the revision budget; that is an intentional
 outcome, not an invitation to bypass the gate.
+
+## Evaluate a model or the harness
+
+`scripts/evaluate.py` runs a manifest of cases through the same agent loop
+and writes `evaluation.json` plus a readable `evaluation.md`. The diagnostic
+suite in [`benchmarks/manifest.json`](benchmarks/manifest.json) contains four
+source-grounded briefs: one with real WHO snapshots and three clearly fictional
+policy documents. Deterministic rubric checks require a passed gate, required
+source ids, a minimum number of supported claims, and presence of key terms.
+That is a **coverage proxy, not semantic grading**.
+
+```sh
+python scripts/evaluate.py --out reports/scripted-baseline
+```
+
+Committed baseline result ([`benchmarks/baseline-scripted`](benchmarks/baseline-scripted/evaluation.md)):
+
+```text
+Gate pass: 4/4 | first pass: 3 | after repair: 1 | blocked: 0 | runtime errors: 0
+Deterministic rubric coverage: 4/4
+```
+
+That baseline verifies the harness and the scripted fixture. **It is not a
+live-model result.** For a real endpoint, set the API key in an environment
+variable, choose a model, and optionally repeat runs:
+
+```sh
+export OPENAI_API_KEY="your-key"
+python scripts/evaluate.py \
+  --backend openai --model "your-model-name" --repeats 3 \
+  --label "your-model-2026-12-21" \
+  --out reports/your-model-run
+```
+
+The evaluation report separates gate pass rate, first-draft pass rate, passes
+after repair, blocked runs, runtime errors, finding-code counts, deterministic
+rubric coverage, and—when the provider reports them—token usage. Live endpoints
+also get harness-measured elapsed time. No live-model report is included in
+this repository yet; see [`docs/evaluation-protocol.md`](docs/evaluation-protocol.md)
+for the suggested protocol and reporting rules. Do not present a single
+favorable run as a general benchmark, and publish blocked runs too.
 
 ## How the loop works
 
@@ -187,7 +228,7 @@ and whether it is the bundled copy.
 
 ## Verification
 
-The repository has **39 standard-library tests** and CI on Python 3.10, 3.12,
+The repository has **53 standard-library tests** and CI on Python 3.10, 3.12,
 and 3.13:
 
 - **Format and normalization:** JSON extraction from plain/fenced/prefaced
@@ -204,6 +245,9 @@ and 3.13:
   model, messages, temperature, env-based API-key header, no-secret manifest,
   error handling, content-parts response handling, and a complete loop over
   HTTP.
+- **Evaluation harness:** manifest validation, rubric checks (gate, claims,
+  sources, term groups), repeats, scripted expectation mismatches, deterministic
+  baseline reproduction, mock-HTTP live-mode usage/timing, runtime errors, and CLI.
 - **CLI:** demo success with helpful output, missing question file, missing
   scripted responses, and missing API-key configuration.
 
@@ -228,6 +272,10 @@ behavior, not a live model's writing quality.
 - **Bounded, not self-improving.** At most `--max-revisions` repair turns are
   allowed (default 2). There is no cross-run memory, multi-agent debate, or
   learned scoring.
+- **The diagnostic suite is small.** One real-source and three fictional-policy
+  cases exercise gate mechanics; they are not a representative benchmark of
+  research quality. Term-group coverage can miss valid paraphrases and cannot
+  certify semantic truth.
 - **Text only.** No PDF/OCR, browser automation, or source fetching is built
   in. The OpenAI adapter speaks `/chat/completions`; provider-specific
   features are out of scope.
@@ -237,11 +285,14 @@ behavior, not a live model's writing quality.
 ```text
 trace-research/
 ├── scripts/trace_research.py          # planner/draft/audit/repair loop + CLI
+├── scripts/evaluate.py                # manifest evaluation + JSON/Markdown reports
 ├── vendor/citeguard.py                # pinned offline gate (MIT)
 ├── examples/who-activity/             # question, WHO snapshots, scripted responses
 ├── examples/who-activity-run/         # committed passed run (7 claims)
+├── benchmarks/                        # diagnostic cases + committed scripted baseline
+├── docs/evaluation-protocol.md        # how to run and report live-model evaluations
 ├── docs/demo.gif                      # rendered demo from the committed run
-├── tests/test_trace_research.py       # 39 standard-library tests
+├── tests/                             # 53 standard-library tests
 ├── SKILL.md                          # operator guidance for agents
 ├── references/operator-protocol.md    # exit codes, artifacts, safety checks
 └── .github/workflows/ci.yml

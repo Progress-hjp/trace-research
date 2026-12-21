@@ -1,0 +1,9 @@
+{
+  "objective": "Answer the question about Helios home-battery warranty using only the supplied snapshot.",
+  "subquestions": [
+    "What does the snapshot state about each requested point?"
+  ],
+  "source_ids": [
+    "S1"
+  ]
+}

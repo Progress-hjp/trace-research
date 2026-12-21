@@ -1,0 +1,86 @@
+{
+  "plan": [
+    {
+      "objective": "Answer the question about Helios home-battery warranty using only the supplied snapshot.",
+      "subquestions": [
+        "What does the snapshot state about each requested point?"
+      ],
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "draft": [
+    {
+      "title": "Helios home-battery warranty brief",
+      "sections": [
+        {
+          "heading": "Coverage and capacity",
+          "claims": [
+            {
+              "text": "The standard warranty covers manufacturing defects for 10 years from the installation date.",
+              "support": "supported",
+              "citations": [
+                {
+                  "source": "S1",
+                  "quote": "The standard warranty covers manufacturing defects for 10 years from the installation date.",
+                  "locator": "Coverage section"
+                }
+              ]
+            },
+            {
+              "text": "Capacity is warranted to retain at least 70 percent of rated capacity through year 10.",
+              "support": "supported",
+              "citations": [
+                {
+                  "source": "S1",
+                  "quote": "Capacity is warranted to retain at least 70 percent of rated capacity through year 10.",
+                  "locator": "Capacity section"
+                }
+              ]
+            },
+            {
+              "text": "Labor for a covered replacement is included during the first 5 years.",
+              "support": "supported",
+              "citations": [
+                {
+                  "source": "S1",
+                  "quote": "Labor for a covered replacement is included during the first 5 years.",
+                  "locator": "Labor section"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Exclusions and inspection",
+          "claims": [
+            {
+              "text": "Damage from unauthorized modification or flood is excluded.",
+              "support": "supported",
+              "citations": [
+                {
+                  "source": "S1",
+                  "quote": "Damage from unauthorized modification or flood is excluded.",
+                  "locator": "Exclusions section"
+                }
+              ]
+            },
+            {
+              "text": "Annual inspection is recommended but not required to keep coverage.",
+              "support": "supported",
+              "citations": [
+                {
+                  "source": "S1",
+                  "quote": "Annual inspection is recommended but is not required to keep coverage.",
+                  "locator": "Inspection section"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repair": []
+}

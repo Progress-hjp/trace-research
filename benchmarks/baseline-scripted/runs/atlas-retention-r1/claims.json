@@ -1,0 +1,64 @@
+{
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Production application logs are retained for 30 days.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Production application logs are retained for 30 days.",
+          "locator": "Retention table"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Security audit logs are retained for 12 months.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Security audit logs are retained for 12 months.",
+          "locator": "Retention table"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Billing records are retained for 7 years.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Billing records are retained for 7 years.",
+          "locator": "Retention table"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "Deletion requests are reviewed within 14 days.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Deletion requests are reviewed within 14 days, but records under a legal hold are excluded from deletion until the hold is released.",
+          "locator": "Deletion requests"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "Records under a legal hold are excluded from deletion until the hold is released.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Deletion requests are reviewed within 14 days, but records under a legal hold are excluded from deletion until the hold is released.",
+          "locator": "Deletion requests"
+        }
+      ]
+    }
+  ]
+}

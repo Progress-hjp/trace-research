@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "citeguard",
+    "version": "1.1.0"
+  },
+  "case": "helios-warranty-r1",
+  "status": "pass",
+  "scope": "mechanical provenance checks; semantic support labels are authored judgments",
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "sources": 1,
+    "claims": 5,
+    "supported": 5,
+    "flagged": 0,
+    "citations": 5
+  },
+  "findings": [],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "The standard warranty covers manufacturing defects for 10 years from the installation date.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "The standard warranty covers manufacturing defects for 10 years from the installation date.",
+          "locator": "Coverage section"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Capacity is warranted to retain at least 70 percent of rated capacity through year 10.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Capacity is warranted to retain at least 70 percent of rated capacity through year 10.",
+          "locator": "Capacity section"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Labor for a covered replacement is included during the first 5 years.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Labor for a covered replacement is included during the first 5 years.",
+          "locator": "Labor section"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "Damage from unauthorized modification or flood is excluded.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Damage from unauthorized modification or flood is excluded.",
+          "locator": "Exclusions section"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "Annual inspection is recommended but not required to keep coverage.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Annual inspection is recommended but is not required to keep coverage.",
+          "locator": "Inspection section"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Helios Home Battery Limited Warranty (fictional)",
+      "url": "https://example.invalid/helios-warranty/source",
+      "retrieved_at": "2026-12-21",
+      "sha256": "525d394b93ea38fd3b32bb28ab811a464c8e0119db0f8a50fb16bcbae58e98d5"
+    }
+  ],
+  "inputs_sha256": {
+    "report.md": "8f7c4522e03c13843717a55300c7fe1f543cf2a18027590ce0a6b943b30e8053",
+    "sources.json": "98e539cccc78f7c6e333f1aa7195a6be61cf698e52626f3da3a62508a3c8ed81",
+    "claims.json": "03beca681162f56126d59e9b484ae6c95810b3af67833e7d3bb160af7b48f13e"
+  }
+}

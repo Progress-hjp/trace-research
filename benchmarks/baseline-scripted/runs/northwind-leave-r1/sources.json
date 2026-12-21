@@ -1,0 +1,11 @@
+{
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Northwind Labs Employee Handbook (fictional)",
+      "url": "https://example.invalid/northwind-leave/source",
+      "retrieved_at": "2026-12-21",
+      "text": "Northwind Labs Employee Handbook (fictional). Full-time employees accrue 20 days of paid leave each calendar year. Up to 5 unused days may be carried into the next calendar year. Carryover days must be used by 31 March. Leave requests of 3 or more consecutive days require manager approval at least 10 business days in advance. Parental leave is administered separately."
+    }
+  ]
+}

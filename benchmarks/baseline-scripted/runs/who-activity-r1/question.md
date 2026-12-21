@@ -1,0 +1,1 @@
+What does the WHO say about the scale of physical inactivity among adults, its associated risk, and the physical activity recommendations for adults aged 18–64? Use only the two supplied WHO snapshots. Do not give medical advice.

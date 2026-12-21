@@ -1,0 +1,86 @@
+{
+  "plan": [
+    {
+      "objective": "Answer the question about Atlas Analytics data retention using only the supplied snapshot.",
+      "subquestions": [
+        "What does the snapshot state about each requested point?"
+      ],
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "draft": [
+    {
+      "title": "Atlas Analytics data retention brief",
+      "sections": [
+        {
+          "heading": "Retention periods",
+          "claims": [
+            {
+              "text": "Production application logs are retained for 30 days.",
+              "support": "supported",
+              "citations": [
+                {
+                  "source": "S1",
+                  "quote": "Production application logs are retained for 30 days.",
+                  "locator": "Retention table"
+                }
+              ]
+            },
+            {
+              "text": "Security audit logs are retained for 12 months.",
+              "support": "supported",
+              "citations": [
+                {
+                  "source": "S1",
+                  "quote": "Security audit logs are retained for 12 months.",
+                  "locator": "Retention table"
+                }
+              ]
+            },
+            {
+              "text": "Billing records are retained for 7 years.",
+              "support": "supported",
+              "citations": [
+                {
+                  "source": "S1",
+                  "quote": "Billing records are retained for 7 years.",
+                  "locator": "Retention table"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Deletion requests and legal holds",
+          "claims": [
+            {
+              "text": "Deletion requests are reviewed within 14 days.",
+              "support": "supported",
+              "citations": [
+                {
+                  "source": "S1",
+                  "quote": "Deletion requests are reviewed within 14 days, but records under a legal hold are excluded from deletion until the hold is released.",
+                  "locator": "Deletion requests"
+                }
+              ]
+            },
+            {
+              "text": "Records under a legal hold are excluded from deletion until the hold is released.",
+              "support": "supported",
+              "citations": [
+                {
+                  "source": "S1",
+                  "quote": "Deletion requests are reviewed within 14 days, but records under a legal hold are excluded from deletion until the hold is released.",
+                  "locator": "Deletion requests"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repair": []
+}

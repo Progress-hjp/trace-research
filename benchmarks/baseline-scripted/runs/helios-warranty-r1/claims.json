@@ -1,0 +1,64 @@
+{
+  "claims": [
+    {
+      "id": "C1",
+      "text": "The standard warranty covers manufacturing defects for 10 years from the installation date.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "The standard warranty covers manufacturing defects for 10 years from the installation date.",
+          "locator": "Coverage section"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Capacity is warranted to retain at least 70 percent of rated capacity through year 10.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Capacity is warranted to retain at least 70 percent of rated capacity through year 10.",
+          "locator": "Capacity section"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Labor for a covered replacement is included during the first 5 years.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Labor for a covered replacement is included during the first 5 years.",
+          "locator": "Labor section"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "Damage from unauthorized modification or flood is excluded.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Damage from unauthorized modification or flood is excluded.",
+          "locator": "Exclusions section"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "Annual inspection is recommended but not required to keep coverage.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Annual inspection is recommended but is not required to keep coverage.",
+          "locator": "Inspection section"
+        }
+      ]
+    }
+  ]
+}

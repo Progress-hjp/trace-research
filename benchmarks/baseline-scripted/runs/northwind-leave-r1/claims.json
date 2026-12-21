@@ -1,0 +1,64 @@
+{
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Full-time employees accrue 20 days of paid leave each calendar year.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Full-time employees accrue 20 days of paid leave each calendar year.",
+          "locator": "Accrual section"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Employees may carry up to 5 unused paid-leave days into the next calendar year.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Up to 5 unused days may be carried into the next calendar year.",
+          "locator": "Carryover section"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Carryover days must be used by 31 March.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Carryover days must be used by 31 March.",
+          "locator": "Carryover section"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "Leave requests of 3 or more consecutive days require manager approval at least 10 business days in advance.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Leave requests of 3 or more consecutive days require manager approval at least 10 business days in advance.",
+          "locator": "Approval section"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "Parental leave is administered separately.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Parental leave is administered separately.",
+          "locator": "Parental leave section"
+        }
+      ]
+    }
+  ]
+}

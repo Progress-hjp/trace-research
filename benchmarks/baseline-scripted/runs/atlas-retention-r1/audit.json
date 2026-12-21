@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "citeguard",
+    "version": "1.1.0"
+  },
+  "case": "atlas-retention-r1",
+  "status": "pass",
+  "scope": "mechanical provenance checks; semantic support labels are authored judgments",
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "sources": 1,
+    "claims": 5,
+    "supported": 5,
+    "flagged": 0,
+    "citations": 5
+  },
+  "findings": [],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Production application logs are retained for 30 days.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Production application logs are retained for 30 days.",
+          "locator": "Retention table"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Security audit logs are retained for 12 months.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Security audit logs are retained for 12 months.",
+          "locator": "Retention table"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Billing records are retained for 7 years.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Billing records are retained for 7 years.",
+          "locator": "Retention table"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "Deletion requests are reviewed within 14 days.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Deletion requests are reviewed within 14 days, but records under a legal hold are excluded from deletion until the hold is released.",
+          "locator": "Deletion requests"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "Records under a legal hold are excluded from deletion until the hold is released.",
+      "support": "supported",
+      "citations": [
+        {
+          "source": "S1",
+          "quote": "Deletion requests are reviewed within 14 days, but records under a legal hold are excluded from deletion until the hold is released.",
+          "locator": "Deletion requests"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Atlas Analytics Data Retention Standard (fictional)",
+      "url": "https://example.invalid/atlas-retention/source",
+      "retrieved_at": "2026-12-21",
+      "sha256": "8fb4af41edfd6601da823ddd24e434c504b1714ed405733c1ae71f923cf8d5f1"
+    }
+  ],
+  "inputs_sha256": {
+    "report.md": "5862bb1d48eaad945a6c00eface4a3689e8bdaf690439feef14d3a85e34d1c4b",
+    "sources.json": "8959e0f6258e886a86dc5d82762c211ab18605c6f57282d4dedcc1e5a746bbae",
+    "claims.json": "9eb72d7ce968a1d73a72cf2770f5d35180cd73197bde88161dc355a5c794c633"
+  }
+}

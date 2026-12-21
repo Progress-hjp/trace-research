@@ -500,7 +500,7 @@ class CliTests(unittest.TestCase):
                 ])
             self.assertEqual(code, 0)
             text = stdout.getvalue()
-            self.assertIn("TraceResearch 1.0.1 - PASSED", text)
+            self.assertIn("TraceResearch 1.1.0 - PASSED", text)
             self.assertIn("attempt 1 [draft]: audit_failed: QUOTE_NOT_FOUND", text)
             self.assertIn("attempt 2 [repair]: passed", text)
             self.assertIn("Final audit: pass - 7 claims, 7 supported, 7 citations, 2 sources", text)
